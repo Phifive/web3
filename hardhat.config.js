@@ -21,8 +21,8 @@ module.exports = {
     zeroscan: {
       url: "https://rpc.zeroscan.org",
       accounts: [
-        "0xbb96d14c636e59149d2323e58127326739028890e3d9e8cd7ef15d76a030a16b",
-      ],
+        "bb96d14c636e59149d2323e58127326739028890e3d9e8cd7ef15d76a030a16b",
+      ], 
       chainId: 5080,
     },
   },
